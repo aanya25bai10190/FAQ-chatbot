@@ -46,7 +46,7 @@ faq-chatbot/
 
 ```
 git clone https://github.com/aanya25bai/FAQ-chatbot.git
-cd faq-chatbot
+cd FAQ-chatbot
 ```
 
 ---
