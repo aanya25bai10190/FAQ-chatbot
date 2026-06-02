@@ -91,7 +91,7 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-👉 https://language-translator-app-hw774tqpxxxvybs7hyhlx7.streamlit.app/
+👉 https://faq-chatbot-j4u45mgkzxja8bn3wurvhy.streamlit.app/
 
 ---
 
